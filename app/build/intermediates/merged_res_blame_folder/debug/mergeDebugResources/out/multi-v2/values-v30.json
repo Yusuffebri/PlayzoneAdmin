@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.playzone.admin.app-mergeDebugResources-73:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Kios Laptop\\.gradle\\caches\\9.0.0\\transforms\\846b3f459a93898601b6b566dd85374f\\transformed\\jetified-material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

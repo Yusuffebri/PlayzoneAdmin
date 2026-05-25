@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">289822852840</string>
+    <string name="google_api_key" translatable="false">AIzaSyBOZorKSnz2rzaqI0DpygYMhciAYc60at0</string>
+    <string name="google_app_id" translatable="false">1:289822852840:android:f9f94b8bb36a66d38cab5d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBOZorKSnz2rzaqI0DpygYMhciAYc60at0</string>
+    <string name="google_storage_bucket" translatable="false">playzone-booking-30eba.firebasestorage.app</string>
+    <string name="project_id" translatable="false">playzone-booking-30eba</string>
+</resources>

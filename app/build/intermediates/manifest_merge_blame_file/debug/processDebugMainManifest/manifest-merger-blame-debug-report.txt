@@ -1,0 +1,533 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.playzone.admin"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:5:5-77
+12-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.VIBRATE" />
+13-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:6:5-66
+13-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:6:22-63
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:26:5-79
+14-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:26:22-76
+15    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+15-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:24:5-68
+15-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:24:22-65
+16    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+16-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:26:5-82
+16-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:26:22-79
+17    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+17-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:26:5-110
+17-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:26:22-107
+18    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+18-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:25:5-79
+18-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:25:22-76
+19    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+19-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:26:5-88
+19-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:26:22-85
+20    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+20-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:27:5-82
+20-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:27:22-79
+21
+22    <permission
+22-->[androidx.core:core:1.15.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d4c063423cc5b2063ab7e5a90928afe4\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.playzone.admin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.15.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d4c063423cc5b2063ab7e5a90928afe4\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.15.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d4c063423cc5b2063ab7e5a90928afe4\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.playzone.admin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.15.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d4c063423cc5b2063ab7e5a90928afe4\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.15.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d4c063423cc5b2063ab7e5a90928afe4\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+27    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+27-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\c5a1b75b97f1d13321679f1e912a17b6\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+27-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\c5a1b75b97f1d13321679f1e912a17b6\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+28
+29    <application
+29-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:8:5-34:19
+30        android:name="com.playzone.admin.PlayzoneAdminApp"
+30-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:9:9-41
+31        android:allowBackup="true"
+31-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:10:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.15.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d4c063423cc5b2063ab7e5a90928afe4\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+33        android:debuggable="true"
+34        android:extractNativeLibs="false"
+35        android:icon="@mipmap/ic_launcher"
+35-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:11:9-43
+36        android:label="Playzone Admin"
+36-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:12:9-39
+37        android:supportsRtl="true"
+37-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:13:9-35
+38        android:testOnly="true"
+39        android:theme="@style/Theme.PlayzoneAdmin" >
+39-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:14:9-51
+40        <activity
+40-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:16:9-24:20
+41            android:name="com.playzone.admin.MainActivity"
+41-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:17:13-41
+42            android:exported="true"
+42-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:18:13-36
+43            android:windowSoftInputMode="adjustResize" >
+43-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:19:13-55
+44            <intent-filter>
+44-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:20:13-23:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:21:17-69
+45-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:21:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:22:17-77
+47-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:22:27-74
+48            </intent-filter>
+49        </activity>
+50
+51        <service
+51-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:26:9-32:19
+52            android:name="com.playzone.admin.service.AdminFCMService"
+52-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:27:13-52
+53            android:exported="false" >
+53-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:28:13-37
+54            <intent-filter>
+54-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:29:13-31:29
+55                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+55-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:30:17-78
+55-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:30:25-75
+56            </intent-filter>
+57        </service>
+58
+59        <activity
+59-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:29:9-46:20
+60            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+60-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:30:13-80
+61            android:excludeFromRecents="true"
+61-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:31:13-46
+62            android:exported="true"
+62-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:32:13-36
+63            android:launchMode="singleTask"
+63-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:33:13-44
+64            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+64-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:34:13-72
+65            <intent-filter>
+65-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:35:13-45:29
+66                <action android:name="android.intent.action.VIEW" />
+66-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:36:17-69
+66-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:36:25-66
+67
+68                <category android:name="android.intent.category.DEFAULT" />
+68-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:38:17-76
+68-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:38:27-73
+69                <category android:name="android.intent.category.BROWSABLE" />
+69-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:39:17-78
+69-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:39:27-75
+70
+71                <data
+71-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:41:17-44:51
+72                    android:host="firebase.auth"
+72-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:42:21-49
+73                    android:path="/"
+73-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:43:21-37
+74                    android:scheme="genericidp" />
+74-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:44:21-48
+75            </intent-filter>
+76        </activity>
+77        <activity
+77-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:47:9-64:20
+78            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+78-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:48:13-79
+79            android:excludeFromRecents="true"
+79-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:49:13-46
+80            android:exported="true"
+80-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:50:13-36
+81            android:launchMode="singleTask"
+81-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:51:13-44
+82            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+82-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:52:13-72
+83            <intent-filter>
+83-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:53:13-63:29
+84                <action android:name="android.intent.action.VIEW" />
+84-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:36:17-69
+84-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:36:25-66
+85
+86                <category android:name="android.intent.category.DEFAULT" />
+86-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:38:17-76
+86-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:38:27-73
+87                <category android:name="android.intent.category.BROWSABLE" />
+87-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:39:17-78
+87-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:39:27-75
+88
+89                <data
+89-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:41:17-44:51
+90                    android:host="firebase.auth"
+90-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:42:21-49
+91                    android:path="/"
+91-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:43:21-37
+92                    android:scheme="recaptcha" />
+92-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:44:21-48
+93            </intent-filter>
+94        </activity>
+95
+96        <service
+96-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:66:9-72:19
+97            android:name="com.google.firebase.components.ComponentDiscoveryService"
+97-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:67:13-84
+98            android:directBootAware="true"
+98-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+99            android:exported="false" >
+99-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:68:13-37
+100            <meta-data
+100-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:69:13-71:85
+101                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+101-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:70:17-109
+102                android:value="com.google.firebase.components.ComponentRegistrar" />
+102-->[com.google.firebase:firebase-auth:23.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a93101cadfd6821374c8bcb1383ba2fa\transformed\jetified-firebase-auth-23.2.0\AndroidManifest.xml:71:17-82
+103            <meta-data
+103-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\264a4dc8122dd5cc3076e3aeecc985bf\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:17:13-19:85
+104                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+104-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\264a4dc8122dd5cc3076e3aeecc985bf\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:18:17-122
+105                android:value="com.google.firebase.components.ComponentRegistrar" />
+105-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\264a4dc8122dd5cc3076e3aeecc985bf\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:19:17-82
+106            <meta-data
+106-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\264a4dc8122dd5cc3076e3aeecc985bf\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:20:13-22:85
+107                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+107-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\264a4dc8122dd5cc3076e3aeecc985bf\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:21:17-111
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\264a4dc8122dd5cc3076e3aeecc985bf\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:22:17-82
+109            <meta-data
+109-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:57:13-59:85
+110                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+110-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:58:17-122
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:59:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:60:13-62:85
+113                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+113-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:61:17-119
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:62:17-82
+115            <meta-data
+115-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:33:13-35:85
+116                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+116-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:34:17-139
+117                android:value="com.google.firebase.components.ComponentRegistrar" />
+117-->[com.google.android.gms:play-services-measurement-api:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\697bcc603ff939d45fbec1d25e2c8e7b\transformed\jetified-play-services-measurement-api-22.4.0\AndroidManifest.xml:35:17-82
+118            <meta-data
+118-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\6226e88ef51ec9d0ecba6bd33da04aa9\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+119                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+119-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\6226e88ef51ec9d0ecba6bd33da04aa9\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+120                android:value="com.google.firebase.components.ComponentRegistrar" />
+120-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\6226e88ef51ec9d0ecba6bd33da04aa9\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+121            <meta-data
+121-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\6226e88ef51ec9d0ecba6bd33da04aa9\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+122                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+122-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\6226e88ef51ec9d0ecba6bd33da04aa9\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\6226e88ef51ec9d0ecba6bd33da04aa9\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+124            <meta-data
+124-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\f0ae726d2be348a1b072c3617e9b4b02\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+125                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+125-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\f0ae726d2be348a1b072c3617e9b4b02\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+126                android:value="com.google.firebase.components.ComponentRegistrar" />
+126-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\f0ae726d2be348a1b072c3617e9b4b02\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+127            <meta-data
+127-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+128                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+128-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+129                android:value="com.google.firebase.components.ComponentRegistrar" />
+129-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+130            <meta-data
+130-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3d869858ce1b8005a95fbba899a27664\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+131                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+131-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3d869858ce1b8005a95fbba899a27664\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+132                android:value="com.google.firebase.components.ComponentRegistrar" />
+132-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3d869858ce1b8005a95fbba899a27664\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+133        </service>
+134
+135        <receiver
+135-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:29:9-40:20
+136            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+136-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:30:13-78
+137            android:exported="true"
+137-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:31:13-36
+138            android:permission="com.google.android.c2dm.permission.SEND" >
+138-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:32:13-73
+139            <intent-filter>
+139-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:33:13-35:29
+140                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+140-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:34:17-81
+140-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:34:25-78
+141            </intent-filter>
+142
+143            <meta-data
+143-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:37:13-39:40
+144                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+144-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:38:17-92
+145                android:value="true" />
+145-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:39:17-37
+146        </receiver>
+147        <!--
+148             FirebaseMessagingService performs security checks at runtime,
+149             but set to not exported to explicitly avoid allowing another app to call it.
+150        -->
+151        <service
+151-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:46:9-53:19
+152            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+152-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:47:13-82
+153            android:directBootAware="true"
+153-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:48:13-43
+154            android:exported="false" >
+154-->[com.google.firebase:firebase-messaging:24.1.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\AndroidManifest.xml:49:13-37
+155            <intent-filter android:priority="-500" >
+155-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:29:13-31:29
+156                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+156-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:30:17-78
+156-->D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\AndroidManifest.xml:30:25-75
+157            </intent-filter>
+158        </service>
+159
+160        <receiver
+160-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:29:9-33:20
+161            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+161-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:30:13-85
+162            android:enabled="true"
+162-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:31:13-35
+163            android:exported="false" >
+163-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:32:13-37
+164        </receiver>
+165
+166        <service
+166-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:35:9-38:40
+167            android:name="com.google.android.gms.measurement.AppMeasurementService"
+167-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:36:13-84
+168            android:enabled="true"
+168-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:37:13-35
+169            android:exported="false" />
+169-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:38:13-37
+170        <service
+170-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:39:9-43:72
+171            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+171-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:40:13-87
+172            android:enabled="true"
+172-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:41:13-35
+173            android:exported="false"
+173-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:42:13-37
+174            android:permission="android.permission.BIND_JOB_SERVICE" />
+174-->[com.google.android.gms:play-services-measurement:22.4.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\530f5c474dec9c13062e37d3f3138fb8\transformed\jetified-play-services-measurement-22.4.0\AndroidManifest.xml:43:13-69
+175
+176        <activity
+176-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\8ea4b76e374fdc658f601215a4075160\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+177            android:name="androidx.compose.ui.tooling.PreviewActivity"
+177-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\8ea4b76e374fdc658f601215a4075160\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+178            android:exported="true" />
+178-->[androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\8ea4b76e374fdc658f601215a4075160\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+179
+180        <provider
+180-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+181            android:name="androidx.startup.InitializationProvider"
+181-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+182            android:authorities="com.playzone.admin.androidx-startup"
+182-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+183            android:exported="false" >
+183-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+184            <meta-data
+184-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+185                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+185-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+186                android:value="androidx.startup" />
+186-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+187            <meta-data
+187-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\44cb85adb63471fa32188eae54ae0b69\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+188                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+188-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\44cb85adb63471fa32188eae54ae0b69\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+189                android:value="androidx.startup" />
+189-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\44cb85adb63471fa32188eae54ae0b69\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+190            <meta-data
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+191                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+191-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+192                android:value="androidx.startup" />
+192-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+193        </provider>
+194
+195        <uses-library
+195-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\4d8044af05597f375d586563264aa349\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:23:9-25:40
+196            android:name="android.ext.adservices"
+196-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\4d8044af05597f375d586563264aa349\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:24:13-50
+197            android:required="false" />
+197-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\4d8044af05597f375d586563264aa349\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:25:13-37
+198
+199        <service
+199-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+200            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+200-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+201            android:enabled="true"
+201-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+202            android:exported="false" >
+202-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+203            <meta-data
+203-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+204                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+204-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+205                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+205-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+206        </service>
+207
+208        <activity
+208-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+209            android:name="androidx.credentials.playservices.HiddenActivity"
+209-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+210            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+210-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+211            android:enabled="true"
+211-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+212            android:exported="false"
+212-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+213            android:fitsSystemWindows="true"
+213-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+214            android:theme="@style/Theme.Hidden" >
+214-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+215        </activity>
+216        <activity
+216-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+217            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+217-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+218            android:excludeFromRecents="true"
+218-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+219            android:exported="false"
+219-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+220            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+220-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+221        <!--
+222            Service handling Google Sign-In user revocation. For apps that do not integrate with
+223            Google Sign-In, this service will never be started.
+224        -->
+225        <service
+225-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+226            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+226-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+227            android:exported="true"
+227-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+228            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+228-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+229            android:visibleToInstantApps="true" />
+229-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+230
+231        <activity
+231-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\81f72e32f11fd0ff5cee567810a416cb\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+232            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+232-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\81f72e32f11fd0ff5cee567810a416cb\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+233            android:exported="false"
+233-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\81f72e32f11fd0ff5cee567810a416cb\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+234            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+234-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\81f72e32f11fd0ff5cee567810a416cb\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+235
+236        <provider
+236-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+237            android:name="com.google.firebase.provider.FirebaseInitProvider"
+237-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+238            android:authorities="com.playzone.admin.firebaseinitprovider"
+238-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+239            android:directBootAware="true"
+239-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+240            android:exported="false"
+240-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+241            android:initOrder="100" />
+241-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+242
+243        <meta-data
+243-->[com.google.android.gms:play-services-basement:18.5.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5b4c48f0669bf69f2c464c7ff16a725a\transformed\jetified-play-services-basement-18.5.0\AndroidManifest.xml:21:9-23:69
+244            android:name="com.google.android.gms.version"
+244-->[com.google.android.gms:play-services-basement:18.5.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5b4c48f0669bf69f2c464c7ff16a725a\transformed\jetified-play-services-basement-18.5.0\AndroidManifest.xml:22:13-58
+245            android:value="@integer/google_play_services_version" />
+245-->[com.google.android.gms:play-services-basement:18.5.0] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5b4c48f0669bf69f2c464c7ff16a725a\transformed\jetified-play-services-basement-18.5.0\AndroidManifest.xml:23:13-66
+246
+247        <receiver
+247-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+248            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+248-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+249            android:directBootAware="false"
+249-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+250            android:enabled="true"
+250-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+251            android:exported="true"
+251-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+252            android:permission="android.permission.DUMP" >
+252-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+253            <intent-filter>
+253-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+254                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+254-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+255            </intent-filter>
+256            <intent-filter>
+256-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+257                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+257-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+258            </intent-filter>
+259            <intent-filter>
+259-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+260                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+260-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+260-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+261            </intent-filter>
+262            <intent-filter>
+262-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+263                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+263-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+263-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+264            </intent-filter>
+265        </receiver>
+266
+267        <service
+267-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3073e19a127ea7b8148696d74ac8512e\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+268            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+268-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3073e19a127ea7b8148696d74ac8512e\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+269            android:exported="false" >
+269-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3073e19a127ea7b8148696d74ac8512e\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+270            <meta-data
+270-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3073e19a127ea7b8148696d74ac8512e\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+271                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+271-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3073e19a127ea7b8148696d74ac8512e\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+272                android:value="cct" />
+272-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3073e19a127ea7b8148696d74ac8512e\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+273        </service>
+274        <service
+274-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1ef81cca70d61eddfcde9d4716860a0c\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+275            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+275-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1ef81cca70d61eddfcde9d4716860a0c\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+276            android:exported="false"
+276-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1ef81cca70d61eddfcde9d4716860a0c\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+277            android:permission="android.permission.BIND_JOB_SERVICE" >
+277-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1ef81cca70d61eddfcde9d4716860a0c\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+278        </service>
+279
+280        <receiver
+280-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1ef81cca70d61eddfcde9d4716860a0c\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+281            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+281-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1ef81cca70d61eddfcde9d4716860a0c\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+282            android:exported="false" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+282-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1ef81cca70d61eddfcde9d4716860a0c\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+283        <activity
+283-->[com.google.android.play:core-common:2.0.3] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\930db7f46e23de68bb08f6dd22e7927f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+284            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+284-->[com.google.android.play:core-common:2.0.3] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\930db7f46e23de68bb08f6dd22e7927f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:15:13-93
+285            android:exported="false"
+285-->[com.google.android.play:core-common:2.0.3] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\930db7f46e23de68bb08f6dd22e7927f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:16:13-37
+286            android:stateNotNeeded="true"
+286-->[com.google.android.play:core-common:2.0.3] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\930db7f46e23de68bb08f6dd22e7927f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:17:13-42
+287            android:theme="@style/Theme.PlayCore.Transparent" />
+287-->[com.google.android.play:core-common:2.0.3] C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\930db7f46e23de68bb08f6dd22e7927f\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:18:13-62
+288    </application>
+289
+290</manifest>

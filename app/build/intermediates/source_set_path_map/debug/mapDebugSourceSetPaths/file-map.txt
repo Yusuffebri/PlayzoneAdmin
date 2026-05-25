@@ -1,0 +1,78 @@
+com.playzone.admin.app-navigation-common-2.8.5-0 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\088a575bca4e4b23f8e75af588725f96\transformed\navigation-common-2.8.5\res
+com.playzone.admin.app-navigation-runtime-ktx-2.8.5-1 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0e397dbf16bb9d688dbdbe82528cd2eb\transformed\navigation-runtime-ktx-2.8.5\res
+com.playzone.admin.app-jetified-play-services-auth-20.7.0-2 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\0f23f0c8510e6daf5b788be6d26217e6\transformed\jetified-play-services-auth-20.7.0\res
+com.playzone.admin.app-jetified-startup-runtime-1.1.1-3 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\105864404154bf72c2627fc6da7eee87\transformed\jetified-startup-runtime-1.1.1\res
+com.playzone.admin.app-jetified-annotation-experimental-1.4.1-4 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\12eb0c6272d744cfc39eb7a87a8b668a\transformed\jetified-annotation-experimental-1.4.1\res
+com.playzone.admin.app-jetified-animation-release-5 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\171ddbb1e8a9ad5ed65003444a281e74\transformed\jetified-animation-release\res
+com.playzone.admin.app-jetified-graphics-path-1.0.1-6 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1b8f86b2d49cfaf9520a7fb0909a8d3d\transformed\jetified-graphics-path-1.0.1\res
+com.playzone.admin.app-jetified-ui-geometry-release-7 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1cedba392654fb884b6ffced89a22eac\transformed\jetified-ui-geometry-release\res
+com.playzone.admin.app-jetified-material-icons-core-release-8 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\1e9ccf280788e4f732bb2f8005624ee6\transformed\jetified-material-icons-core-release\res
+com.playzone.admin.app-jetified-navigation-compose-2.8.5-9 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\29e4aeeccb3a06623bbf93d17c51d15a\transformed\jetified-navigation-compose-2.8.5\res
+com.playzone.admin.app-jetified-foundation-layout-release-10 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\2d6a19e73af9415a576e167fd85f376b\transformed\jetified-foundation-layout-release\res
+com.playzone.admin.app-jetified-credentials-1.2.0-rc01-11 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\32a8e32c6df1045adb962d0dba0a3f8e\transformed\jetified-credentials-1.2.0-rc01\res
+com.playzone.admin.app-jetified-ui-util-release-12 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3541bf9f28ffef51754dafe2170cd781\transformed\jetified-ui-util-release\res
+com.playzone.admin.app-jetified-lifecycle-runtime-compose-release-13 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\36b2a3299f97b8c63cdd8e972bd3226a\transformed\jetified-lifecycle-runtime-compose-release\res
+com.playzone.admin.app-jetified-ui-tooling-preview-release-14 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\3bde17dfff7847aab7c79a20161103db\transformed\jetified-ui-tooling-preview-release\res
+com.playzone.admin.app-jetified-runtime-release-15 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\40ce47b41b003ac86bc97f568549e86a\transformed\jetified-runtime-release\res
+com.playzone.admin.app-jetified-lifecycle-runtime-release-16 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\438c462f1b70234dc91d1e105dfdf616\transformed\jetified-lifecycle-runtime-release\res
+com.playzone.admin.app-jetified-lifecycle-viewmodel-savedstate-2.8.7-17 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\43bad1e1ea5eb3ec71023242d4fff6fe\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\res
+com.playzone.admin.app-jetified-customview-poolingcontainer-1.0.0-18 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\44a11e14af76568dcb8fbae0232af8ea\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.playzone.admin.app-jetified-lifecycle-process-2.8.7-19 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\44cb85adb63471fa32188eae54ae0b69\transformed\jetified-lifecycle-process-2.8.7\res
+com.playzone.admin.app-jetified-ads-adservices-1.1.0-beta11-20 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\4d8044af05597f375d586563264aa349\transformed\jetified-ads-adservices-1.1.0-beta11\res
+com.playzone.admin.app-jetified-profileinstaller-1.3.1-21 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\51c4690cd296d31cf79cae3a5cc4f027\transformed\jetified-profileinstaller-1.3.1\res
+com.playzone.admin.app-jetified-ui-graphics-release-22 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\52ade9ee2d10864192ac14570d4c8b61\transformed\jetified-ui-graphics-release\res
+com.playzone.admin.app-jetified-core-splashscreen-1.0.1-23 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\558d0a94a6e193ee67a7e3546b5e3bd5\transformed\jetified-core-splashscreen-1.0.1\res
+com.playzone.admin.app-jetified-firebase-messaging-24.1.1-24 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5a1dafc69698405278a153d1c2dd4677\transformed\jetified-firebase-messaging-24.1.1\res
+com.playzone.admin.app-jetified-material-icons-extended-release-25 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5af475e45c9cf8468ebba8cbdb286886\transformed\jetified-material-icons-extended-release\res
+com.playzone.admin.app-jetified-play-services-basement-18.5.0-26 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\5b4c48f0669bf69f2c464c7ff16a725a\transformed\jetified-play-services-basement-18.5.0\res
+com.playzone.admin.app-jetified-ui-text-release-27 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\629372cb9f88352759d6ec40faa275f7\transformed\jetified-ui-text-release\res
+com.playzone.admin.app-jetified-activity-ktx-1.9.3-28 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\645b18c73cc2155823d3062d8391ffa6\transformed\jetified-activity-ktx-1.9.3\res
+com.playzone.admin.app-jetified-appcompat-resources-1.7.0-29 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\689c962e6d7b455d47df18b1e51dc012\transformed\jetified-appcompat-resources-1.7.0\res
+com.playzone.admin.app-lifecycle-livedata-2.8.7-30 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\68a08d6d90346ae393f0ac8a1ae1f118\transformed\lifecycle-livedata-2.8.7\res
+com.playzone.admin.app-jetified-runtime-saveable-release-31 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\7842555920eed3039333bb69d15b79b2\transformed\jetified-runtime-saveable-release\res
+com.playzone.admin.app-jetified-hilt-navigation-compose-1.2.0-32 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\7afb847fb8426478bc73349550b49ee2\transformed\jetified-hilt-navigation-compose-1.2.0\res
+com.playzone.admin.app-navigation-common-ktx-2.8.5-33 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\7ccd46fd8cae6b4fa4bfbc3f1cfb9dc8\transformed\navigation-common-ktx-2.8.5\res
+com.playzone.admin.app-jetified-material-release-34 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\7f5094b3dbddecd45d05708269bb62cc\transformed\jetified-material-release\res
+com.playzone.admin.app-jetified-tracing-1.2.0-35 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\804b69effeec48f9fc58a5bed7d3667b\transformed\jetified-tracing-1.2.0\res
+com.playzone.admin.app-jetified-emoji2-1.3.0-36 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\80606327ba0dce09a61c2c92f2cbbb38\transformed\jetified-emoji2-1.3.0\res
+com.playzone.admin.app-jetified-lifecycle-viewmodel-compose-release-37 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\81d1c76fe2c1b2217dccbb0e54740439\transformed\jetified-lifecycle-viewmodel-compose-release\res
+com.playzone.admin.app-jetified-play-services-base-18.5.0-38 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\81f72e32f11fd0ff5cee567810a416cb\transformed\jetified-play-services-base-18.5.0\res
+com.playzone.admin.app-jetified-material3-release-39 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\846b3f459a93898601b6b566dd85374f\transformed\jetified-material3-release\res
+com.playzone.admin.app-jetified-hilt-navigation-1.2.0-40 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\8e4b5af3e55adb8a15f7663868fb7f24\transformed\jetified-hilt-navigation-1.2.0\res
+com.playzone.admin.app-jetified-ui-tooling-release-41 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\8ea4b76e374fdc658f601215a4075160\transformed\jetified-ui-tooling-release\res
+com.playzone.admin.app-jetified-core-common-2.0.3-42 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\930db7f46e23de68bb08f6dd22e7927f\transformed\jetified-core-common-2.0.3\res
+com.playzone.admin.app-jetified-coil-base-2.6.0-43 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\934cb595daa6d745eadcc66852d42b4c\transformed\jetified-coil-base-2.6.0\res
+com.playzone.admin.app-fragment-1.5.4-44 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\94209859a0006e04af5fa0b31f4ab28a\transformed\fragment-1.5.4\res
+com.playzone.admin.app-jetified-lifecycle-runtime-ktx-release-45 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\955ca1b501b140e101846fde02feb6b4\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.playzone.admin.app-jetified-lifecycle-viewmodel-release-46 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\9aea32c77b35bd5f347486651b61a8c6\transformed\jetified-lifecycle-viewmodel-release\res
+com.playzone.admin.app-jetified-activity-compose-1.9.3-47 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\9b14bea61d5ddc6cc57cf5109eca2394\transformed\jetified-activity-compose-1.9.3\res
+com.playzone.admin.app-jetified-emoji2-views-helper-1.3.0-48 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\9e810457e103c4659b08d304606d168e\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.playzone.admin.app-jetified-ui-tooling-data-release-49 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\a07ffc1643432a4db6171aaa36a8d1cc\transformed\jetified-ui-tooling-data-release\res
+com.playzone.admin.app-navigation-runtime-2.8.5-50 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\b249645b03d5ef24f193ffef5ab423b3\transformed\navigation-runtime-2.8.5\res
+com.playzone.admin.app-lifecycle-livedata-core-2.8.7-51 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\b4b5a77fea705392f30bac9d386dec71\transformed\lifecycle-livedata-core-2.8.7\res
+com.playzone.admin.app-appcompat-1.7.0-52 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\bb291c3e98213a531b59ac9edd2d13f2\transformed\appcompat-1.7.0\res
+com.playzone.admin.app-jetified-core-ktx-1.15.0-53 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\bf0b70aa4261c6bb86e1d97618c0b673\transformed\jetified-core-ktx-1.15.0\res
+com.playzone.admin.app-browser-1.4.0-54 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\c22a750f94a62f82c6ccef03e6ebcb5c\transformed\browser-1.4.0\res
+com.playzone.admin.app-jetified-lifecycle-viewmodel-ktx-2.8.7-55 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\c26a17183b482b5b4b99c6fb342ba7e0\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\res
+com.playzone.admin.app-jetified-material-ripple-release-56 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\c4191bc29c328a4e1977fcf6a2d17f06\transformed\jetified-material-ripple-release\res
+com.playzone.admin.app-jetified-ui-release-57 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\c824b9f83bcbf0d3a925c9c3f6c716ef\transformed\jetified-ui-release\res
+com.playzone.admin.app-jetified-animation-core-release-58 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\c9e3b25511d47dbdcdbe1d9a31759491\transformed\jetified-animation-core-release\res
+com.playzone.admin.app-jetified-activity-1.9.3-59 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d08cb669720dcb70d294e9f6a7716bb4\transformed\jetified-activity-1.9.3\res
+com.playzone.admin.app-core-1.15.0-60 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d4c063423cc5b2063ab7e5a90928afe4\transformed\core-1.15.0\res
+com.playzone.admin.app-jetified-ui-unit-release-61 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\d6fbefdca3035ac9f1723fa9403123f1\transformed\jetified-ui-unit-release\res
+com.playzone.admin.app-jetified-lifecycle-livedata-core-ktx-2.8.7-62 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\de8a00936aaf835b81239dd14becb67b\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\res
+com.playzone.admin.app-jetified-credentials-play-services-auth-1.2.0-rc01-63 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\deeec8c2813a2b3713521772122bfb35\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\res
+com.playzone.admin.app-jetified-foundation-release-64 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\df051ff99af172f765d61b0a492461a3\transformed\jetified-foundation-release\res
+com.playzone.admin.app-jetified-ads-adservices-java-1.1.0-beta11-65 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ed152d6802981f6e6eb05e992c300e36\transformed\jetified-ads-adservices-java-1.1.0-beta11\res
+com.playzone.admin.app-core-runtime-2.2.0-66 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\eeb5dff0cd760e6d70866a3c45f9ca5f\transformed\core-runtime-2.2.0\res
+com.playzone.admin.app-jetified-firebase-common-21.0.0-67 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\ef2f277a89cf8146b2153e4442d7c450\transformed\jetified-firebase-common-21.0.0\res
+com.playzone.admin.app-jetified-savedstate-1.2.1-68 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\f2e916dfc621c7c8680b8f39962af821\transformed\jetified-savedstate-1.2.1\res
+com.playzone.admin.app-jetified-savedstate-ktx-1.2.1-69 C:\Users\Kios Laptop\.gradle\caches\9.0.0\transforms\f5100f1a7459051c14a09d1bcd6bab48\transformed\jetified-savedstate-ktx-1.2.1\res
+com.playzone.admin.app-pngs-70 D:\PlayzoneAdmin\PlayzoneAdmin\app\build\generated\res\pngs\debug
+com.playzone.admin.app-res-71 D:\PlayzoneAdmin\PlayzoneAdmin\app\build\generated\res\processDebugGoogleServices
+com.playzone.admin.app-resValues-72 D:\PlayzoneAdmin\PlayzoneAdmin\app\build\generated\res\resValues\debug
+com.playzone.admin.app-packageDebugResources-73 D:\PlayzoneAdmin\PlayzoneAdmin\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.playzone.admin.app-packageDebugResources-74 D:\PlayzoneAdmin\PlayzoneAdmin\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.playzone.admin.app-debug-75 D:\PlayzoneAdmin\PlayzoneAdmin\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.playzone.admin.app-debug-76 D:\PlayzoneAdmin\PlayzoneAdmin\app\src\debug\res
+com.playzone.admin.app-main-77 D:\PlayzoneAdmin\PlayzoneAdmin\app\src\main\res
